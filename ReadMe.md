@@ -8,7 +8,6 @@ Research Intern at **C-DAC Chennai** working on OpenStack Horizon, cloud-native 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nandha-kumar-k07/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandhakumar0242@gmail.com)
-[![Profile views](https://komarev.com/ghpvc/?username=nandha-07&style=for-the-badge&color=0f766e)](https://github.com/nandha-07)
 
 </div>
 
